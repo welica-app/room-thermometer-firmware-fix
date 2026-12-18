@@ -1,0 +1,9 @@
+case,event_ms,event,request_id,temp_tenths,expect_state,expect_temp_tenths
+late,0,REQUEST,1,,,
+late,5,SAMPLE,1,213,,
+late,20,REQUEST,2,,,
+late,29,SAMPLE,2,229,,
+late,29,CHECK,,,stale,213
+late,40,REQUEST,3,,,
+late,44,SAMPLE,3,216,,
+late,44,CHECK,,,fresh,216

@@ -1,0 +1,7 @@
+source,event_ms,event,request_id,raw_sensor_tenths,display_tenths,display_state
+supplied_fictional_board_capture,0,request,1,,,
+supplied_fictional_board_capture,5,SENSOR_DONE,1,213,213,fresh
+supplied_fictional_board_capture,20,request,2,,,
+supplied_fictional_board_capture,29,SENSOR_DONE,2,229,213,stale
+supplied_fictional_board_capture,40,request_slot_no_start_pulse,3,,,
+supplied_fictional_board_capture,44,no_accepted_completion,3,,213,stale

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" role="img" aria-labelledby="title desc">
+  <title id="title">Fictional thermometer signal path</title>
+  <desc id="desc">A completion signal connects U2 pin 4 to U1 pin P07. The data bus connects U2 to U1. The controller firmware updates display D1.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#163947"/></marker></defs>
+  <rect width="720" height="240" fill="#fff"/>
+  <g fill="#e9f3f5" stroke="#163947" stroke-width="2">
+    <rect x="20" y="74" width="155" height="112" rx="8"/>
+    <rect x="341" y="74" width="151" height="112" rx="8"/>
+    <rect x="583" y="74" width="117" height="112" rx="8"/>
+  </g>
+  <g stroke="#163947" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M175 105 H335"/>
+    <path d="M175 156 H335"/>
+    <path d="M492 132 H577"/>
+  </g>
+  <g font-family="sans-serif" fill="#122d38" font-size="15" text-anchor="middle">
+    <text x="98" y="122">Sensor U2</text>
+    <text x="98" y="144">Completion pin 4</text>
+    <text x="255" y="96">SENSOR_DONE</text>
+    <text x="255" y="148">DATA[7:0]</text>
+    <text x="416" y="122">Controller U1</text>
+    <text x="416" y="144">Input P07</text>
+    <text x="536" y="121">Firmware</text>
+    <text x="642" y="137">Display D1</text>
+    <text x="360" y="219">Signal path for the exercise</text>
+  </g>
+</svg>

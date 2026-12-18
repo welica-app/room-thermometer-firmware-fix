@@ -1,0 +1,4 @@
+case,event_ms,event,request_id,temp_tenths,expect_state,expect_temp_tenths
+boundary,0,REQUEST,1,,,
+boundary,8,SAMPLE,1,211,,
+boundary,8,CHECK,,,fresh,211

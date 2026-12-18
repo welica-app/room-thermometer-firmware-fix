@@ -1,0 +1,8 @@
+case,event_ms,event,request_id,temp_tenths,expect_state,expect_temp_tenths
+old_id,0,REQUEST,1,,,
+old_id,9,CHECK,,,stale,
+old_id,20,REQUEST,2,,,
+old_id,22,SAMPLE,1,209,,
+old_id,22,CHECK,,,stale,
+old_id,27,SAMPLE,2,208,,
+old_id,27,CHECK,,,fresh,208
